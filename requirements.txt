@@ -8,5 +8,5 @@ python-dotenv==1.0.1       # Environment variables
 aiosqlite==0.20.0          # Async SQLite for logging
 aiofiles==24.1.0           # Async file I/O for agent logging
 prometheus-client==0.20.0  # Metrics tracking
-pytest==8.2.2              # Testing
+pytest==9.0.3              # Testing
 pytest-asyncio==0.23.7     # Async testing
