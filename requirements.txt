@@ -4,7 +4,7 @@ textual==0.47.1            # Modern TUI framework
 pydantic>=2.9.0            # Data validation (required by ollama)
 pyyaml==6.0.1              # Config files
 structlog==24.2.0          # Structured logging
-python-dotenv==1.0.1       # Environment variables
+python-dotenv==1.2.2       # Environment variables
 aiosqlite==0.20.0          # Async SQLite for logging
 aiofiles==24.1.0           # Async file I/O for agent logging
 prometheus-client==0.20.0  # Metrics tracking
